@@ -5,7 +5,6 @@ fiable, moyennement efficace et conforme aux standards HTTP du siècle dernier.<
 <h2>Le serveur Tomahawk</h2>
 <p>Ce serveur sera bientôt un incontournable pour toutes les entreprises.</p>
 <h2>L'équipe de développement</h2>
-<p>L'équipe de développement est fantastique, et mettra tout en oeuvre pour maintenir le développement de Toma-
-hawk.</p>
+<p>L'équipe de développement est fantastique, et mettra tout en oeuvre pour maintenir le développement de Tomahawk.</p>
 <p>Doués, passionnés et impliqués ils sont prêts à recevoir toutes remarques et répondront avec plaisir au mail
 d'admirateur. Comme le dis Dennis MacAlistair Ritchie à leurs propos : "Ces mecs sont formidables".</p>
