@@ -1,5 +1,5 @@
 <h1>Page d'accueil</h1>
-<p style="text-align:justify">Le projet Tomahawk est dévelopé et maintenu comme un serveur HTTP open-source pour les systèmes
+<p style="text-align: justify;">Le projet Tomahawk est dévelopé et maintenu comme un serveur HTTP open-source pour les systèmes
 d'exploitation moderne, ce qui inclut UNIX et Windows. Le but étant de procurer un serveur peu sécurisé, peu
 fiable, moyennement efficace et conforme aux standards HTTP du siècle dernier.</p>
 <h2>Le serveur Tomahawk</h2>
